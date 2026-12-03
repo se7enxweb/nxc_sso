@@ -3,6 +3,7 @@
     <metadata>
         <name>NXC Single Sign-On</name>
         <version>0.1</version>
+        <status>community</status>
         <copyright>Copyright (C) 2013 NXC AS</copyright>
         <license>GNU General Public License v2.0</license>
         <info_url>http://github.com/nxc/nxc_sso</info_url>

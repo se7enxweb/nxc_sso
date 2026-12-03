@@ -49,3 +49,5 @@ In this case need to handle GET variable redirect_url in user/login.tpl
 like:
 
     <input type="hidden" name="RedirectURI" value="{ezhttp( 'redirect_url', 'get' )|wash}" />
+
+**Official status:** Official Community Project for Exponential 6. Usable with Exponential 6 after review; not yet in the App Store.
